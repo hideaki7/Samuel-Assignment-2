@@ -6,13 +6,12 @@ Tugas ini bertujuan untuk membuat program berbasis Object-Oriented Programming (
 ## Implementasi
 - Membuat beberapa class:
   - `Mahasiswa`
-  - `Nilai`
+  - `Nilai_Mahasiswa`
   - `Jadwal_Kuliah`
   - `User`
 - Setiap class memiliki fungsi untuk menampilkan data (misalnya `tampilkanData()`, `tampilkanKHS()`, dll)
-- Menggunakan **namespace** pada setiap class untuk menghindari konflik nama
-- Memisahkan kode ke dalam file `.hpp` (deklarasi) dan `.cpp` (implementasi)
-- Menggabungkan semua file menggunakan proses compile multi-file (`g++ *.cpp`)
+- Menggunakan **namespace** pada setiap class untuk menghindari masalah penamaan
+- Memisahkan kode ke dalam file `.hpp` untuk deklarasi dan `.cpp` untuk implementasi
 
 ## Hasil
 Program berhasil dijalankan dan menampilkan data sesuai dengan masing-masing class dengan output sebagai berikut.
